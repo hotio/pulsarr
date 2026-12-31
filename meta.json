@@ -3,7 +3,7 @@
   "latest": true,
   "test_amd64": true,
   "test_arm64": true,
-  "test_url": "http://localhost:3003",
+  "test_url": "http://localhost:3003/api/docs",
   "upstream_image": "ghcr.io/hotio/base",
   "upstream_tag": "resolutevpn",
   "upstream_tag_sha": "resolutevpn-c3eb270",
