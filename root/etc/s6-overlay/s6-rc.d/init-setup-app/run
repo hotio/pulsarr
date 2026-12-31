@@ -15,3 +15,8 @@ ENVIRONMENT APP
 WEBUI_PORTS=${WEBUI_PORTS}
 ----------------------------------------------------------------------
 "
+
+log_inf "Running database migrations..."
+dataDir="${CONFIG_DIR}" && export dataDir
+"${APP_DIR}/bin/bun" run --bun "${APP_DIR}/bin/migrations/migrate.ts"
+find "${CONFIG_DIR}/db" \( ! -user hotio -or ! -group hotio \) -exec chown hotio:hotio {} +
